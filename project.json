@@ -1,0 +1,21 @@
+{
+  "overview": "A 3D offline mini-golf game you can play right in your browser. Drag to aim, release to shoot, and see how many strokes it takes to sink the ball. Features realistic ball physics, a fully designed course with obstacles, and a score tracker.",
+  "features": [
+    "3D mini-golf course with tee, green, hole, and obstacles",
+    "Click-and-drag aiming with power indicator",
+    "Realistic ball physics — gravity, bounce, and rolling",
+    "Stroke counter and par display",
+    "Hole completion screen with replay",
+    "Smooth camera that follows the ball"
+  ],
+  "category": "game",
+  "tags": [
+    "golf",
+    "game",
+    "3d",
+    "offline",
+    "physics",
+    "mini-golf"
+  ],
+  "last_updated": "2026-04-18T02:09:34.332Z"
+}
